@@ -1,14 +1,14 @@
 # **Welcome to the Wallet Service wiki!**
 
-## **Introduction:**
+## **Introduction**
 Wallet service is a simple micro service which enables the external clients to maintain players account balance by doing credit and debit transactions. For any player who has been already registered with the application, clients can do either debit or credit transaction on their balance via a single rest end point provided with this service. Callers can also get the real time balance of player's account in the API response along with the transaction status (Success or Failure).
 
-## **Criteria's to be satisfied:**
+## **Criteria's to be satisfied**
 1. Player should have minimum balance which should be more than or equal to the amount he wants to be debited
 2. Player must be registered with the application already.
 3. External clients should provide a globally unique id for each transaction they are registering.
 
-## **Functional and Non functional details:**
+## **Functional and Non functional details**
 ### **Application Design**
 * Wallet Service is designed with 3 tier layers - Controller, Service and Repository are layers implemented for handling service request,  business implementations, data tiers. 
 * Bounded context for the service is handling the transactions and maintaining the players balance. 
@@ -44,6 +44,7 @@ Wallet service is a simple micro service which enables the external clients to m
 * **Service Registry** - Applications(instances) can self register themselves into a registry(i.e Spring cloud eureka) in order to expose them for the discovery, routing, load balancing.
 * **API Gateway** - To do the reverse proxy for the services (Netflix Zuul)
 * **Load Balancing** - Ribbon client can be used to route the incoming traffic to the appropriate service or instance end poits based on the load.
+* **Scaling** - Scaling can be done by increasing the service instances based on the previous load monitored or increasing the containers dynamically based on the incoming traffic load.
 * **Resilience and fault tolerance** - Hystrix circuit breaker pattern can be integrated with the application to mark the faulty instance and route the incoming traffic to the other instances.
 * **Logging, Tracing** - Distributed logging and tracing functionality can be added to the application to avoid the boilerplate code, unnecessary load in the application.
 * **Monitoring** - Application level metrics such as performance data, caching can be exposed to the other consumers such as prometheus to get some insights over applications data consumption, behavior, load, performance, Scalability decisions can be made based on those values in form of visualization.
