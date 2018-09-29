@@ -39,7 +39,7 @@ Wallet service is a simple micro service which enables the external clients to m
 * Rest API documentation is integrated with Swagger UI, API first development is achieved with this implementation.
 * Java doc can be added with the application regarding the business impl, constraints.
 
-### **Production Ready features**
+### **Production Ready features**(To be done)
 * **Externalized Config** - Configurations, Dynamically changing attributes can be moved and added into a cloud config server, in order to achieve loosely coupling between app and config(i.e Spring Cloud config)
 * **Service Registry** - Applications(instances) can self register themselves into a registry(i.e Spring cloud eureka) in order to expose them for the discovery, routing, load balancing.
 * **API Gateway** - To do the reverse proxy for the services (Netflix Zuul)
