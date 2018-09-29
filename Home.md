@@ -35,18 +35,18 @@ Wallet service is a simple micro service which enables the external clients to m
 * Controllers and Rest domain objects validation can be tested with mockMvc, Delegates(Business impl classes) can be tested with junit cases with appropriate data with scenarios. 
 * Exceptions and exception handlers can be triggered and validated.
 
-### ** Documentation **
+### **Documentation**
 * Rest API documentation is integrated with Swagger UI, API first development is achieved with this implementation.
 * Java doc can be added with the application regarding the business impl, constraints.
 
-### ** Production Ready features **
-* ** Externalized Config ** - Configurations, Dynamically changing attributes can be moved and added into a cloud config server, in order to achieve loosely coupling between app and config(i.e Spring Cloud config)
-* ** Service Registry ** - Applications(instances) can self register themselves into a registry(i.e Spring cloud eureka) in order to expose them for the discovery, routing, load balancing.
-* ** API Gateway ** - To do the reverse proxy for the services (Netflix Zuul)
-* ** Load Balancing ** - Ribbon client can be used to route the incoming traffic to the appropriate service or instance end poits based on the load.
-* ** Resilience and fault tolerance ** - Hystrix circuit breaker pattern can be integrated with the application to mark the faulty instance and route the incoming traffic to the other instances.
-* ** Logging, Tracing, Security ** - Distributed logging and tracing functionality can be added to the application to avoid the boilerplate code, unnecessary load in the application.
-* ** Monitoring ** - Application level metrics such as performance data, caching can be exposed to the other consumers such as prometheus to get some insights over applications data consumption, behavior, load, performance, Scalability decisions can be made based on those values in form of visualization.
-* ** Security ** Spring security can be added to the application in order to maintain the role based access or fine grained access over the resources of the application.
+### **Production Ready features**
+* **Externalized Config** - Configurations, Dynamically changing attributes can be moved and added into a cloud config server, in order to achieve loosely coupling between app and config(i.e Spring Cloud config)
+* **Service Registry** - Applications(instances) can self register themselves into a registry(i.e Spring cloud eureka) in order to expose them for the discovery, routing, load balancing.
+* **API Gateway** - To do the reverse proxy for the services (Netflix Zuul)
+* **Load Balancing** - Ribbon client can be used to route the incoming traffic to the appropriate service or instance end poits based on the load.
+* **Resilience and fault tolerance** - Hystrix circuit breaker pattern can be integrated with the application to mark the faulty instance and route the incoming traffic to the other instances.
+* **Logging, Tracing** - Distributed logging and tracing functionality can be added to the application to avoid the boilerplate code, unnecessary load in the application.
+* **Monitoring** - Application level metrics such as performance data, caching can be exposed to the other consumers such as prometheus to get some insights over applications data consumption, behavior, load, performance, Scalability decisions can be made based on those values in form of visualization.
+* **Security** Spring security can be added to the application in order to maintain the role based access or fine grained access over the resources of the application.
 
 
